@@ -1,0 +1,405 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\A_CODE\\RazorPagesTutorial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\emp\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\emp\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\shared\\_displayemployeepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\shared\\_displayemployeepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\emp\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\emp\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\emp\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\emp\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\emp\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\emp\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial.services\\mockemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|solutionrelative:razorpagestutorial.services\\mockemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B476E1-AC09-4B19-8797-302203B61D8D}|RazorPagesTutorial.Models\\RazorPagesTutorial.Models.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B476E1-AC09-4B19-8797-302203B61D8D}|RazorPagesTutorial.Models\\RazorPagesTutorial.Models.csproj|solutionrelative:razorpagestutorial.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial.services\\iemployyyeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|solutionrelative:razorpagestutorial.services\\iemployyyeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\emp\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\emp\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\emp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\emp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\emp\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\emp\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\emp\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\emp\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\bundleconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\bundleconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial.services\\sqlemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|solutionrelative:razorpagestutorial.services\\sqlemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC28D814-0F18-4007-B3DF-D6C84977BB64}|RazorPagesTutorial\\RazorPagesTutorial.csproj|solutionrelative:razorpagestutorial\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial.services\\appdbcontex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|solutionrelative:razorpagestutorial.services\\appdbcontex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial.services\\migrations\\20240330060813_  initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|solutionrelative:razorpagestutorial.services\\migrations\\20240330060813_  initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B476E1-AC09-4B19-8797-302203B61D8D}|RazorPagesTutorial.Models\\RazorPagesTutorial.Models.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial.models\\razorpagestutorial.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{10B476E1-AC09-4B19-8797-302203B61D8D}|RazorPagesTutorial.Models\\RazorPagesTutorial.Models.csproj|solutionrelative:razorpagestutorial.models\\razorpagestutorial.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial.services\\migrations\\appdbcontexmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|solutionrelative:razorpagestutorial.services\\migrations\\appdbcontexmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial.services\\razorpagestutorial.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|solutionrelative:razorpagestutorial.services\\razorpagestutorial.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|f:\\a_code\\razorpagestutorial\\razorpagestutorial.services\\migrations\\20240402041921_spgetemployeebyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ADC209B-0D8B-44D4-BDA6-2650D4CF9F26}|RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj|solutionrelative:razorpagestutorial.services\\migrations\\20240402041921_spgetemployeebyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_DisplayEmployeePartial.cshtml",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Shared\\_DisplayEmployeePartial.cshtml",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Shared\\_DisplayEmployeePartial.cshtml",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Shared\\_DisplayEmployeePartial.cshtml",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Shared\\_DisplayEmployeePartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T14:07:32.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Emp\\Edit.cshtml.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Edit.cshtml.cs",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Emp\\Edit.cshtml.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAADwv0MAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T14:11:02.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Delete.cshtml",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Emp\\Delete.cshtml",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Delete.cshtml",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Emp\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-25T11:22:45.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Edit.cshtml",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Emp\\Edit.cshtml",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Edit.cshtml",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Emp\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T14:07:40.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\appsettings.json",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\appsettings.json",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\appsettings.json",
+              "RelativeToolTip": "RazorPagesTutorial\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-03-29T17:50:47.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-06T11:30:36.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Emp\\Delete.cshtml.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Delete.cshtml.cs",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Emp\\Delete.cshtml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wBMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-25T11:22:50.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MockEmployeeRepository.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\MockEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial.Services\\MockEmployeeRepository.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\MockEmployeeRepository.cs",
+              "RelativeToolTip": "RazorPagesTutorial.Services\\MockEmployeeRepository.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAAAswHQAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-30T06:28:37.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEmployyyeeRepository.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\IEmployyyeeRepository.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial.Services\\IEmployyyeeRepository.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\IEmployyyeeRepository.cs",
+              "RelativeToolTip": "RazorPagesTutorial.Services\\IEmployyyeeRepository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAuwAwAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-25T11:18:34.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Models\\Employee.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial.Models\\Employee.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Models\\Employee.cs",
+              "RelativeToolTip": "RazorPagesTutorial.Models\\Employee.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABgAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T17:53:11.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Details.cshtml",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Emp\\Details.cshtml",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Details.cshtml",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Emp\\Details.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAADAAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-25T11:23:05.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Index.cshtml",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Emp\\Index.cshtml",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Index.cshtml",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Emp\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-29T17:40:44.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Program.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Program.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Program.cs",
+              "RelativeToolTip": "RazorPagesTutorial\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T18:02:40.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Emp\\Details.cshtml.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Details.cshtml.cs",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Emp\\Details.cshtml.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAQwBkAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-25T11:23:01.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Emp\\Index.cshtml.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Emp\\Index.cshtml.cs",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Emp\\Index.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-31T13:56:48.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SQLEmployeeRepository.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\SQLEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial.Services\\SQLEmployeeRepository.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\SQLEmployeeRepository.cs",
+              "RelativeToolTip": "RazorPagesTutorial.Services\\SQLEmployeeRepository.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAjwBMAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-30T06:19:36.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "bundleconfig.json",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\bundleconfig.json",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\bundleconfig.json",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\bundleconfig.json",
+              "RelativeToolTip": "RazorPagesTutorial\\bundleconfig.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-08-30T17:16:16.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RazorPagesTutorial\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RazorPagesTutorial\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-28T14:07:20.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDbContexModelSnapshot.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\Migrations\\AppDbContexModelSnapshot.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial.Services\\Migrations\\AppDbContexModelSnapshot.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\Migrations\\AppDbContexModelSnapshot.cs",
+              "RelativeToolTip": "RazorPagesTutorial.Services\\Migrations\\AppDbContexModelSnapshot.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAcAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-02T05:15:09.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppDbContex.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\AppDbContex.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial.Services\\AppDbContex.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\AppDbContex.cs",
+              "RelativeToolTip": "RazorPagesTutorial.Services\\AppDbContex.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T14:15:17.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20240330060813_  InitialCreate.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\Migrations\\20240330060813_  InitialCreate.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial.Services\\Migrations\\20240330060813_  InitialCreate.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\Migrations\\20240330060813_  InitialCreate.cs",
+              "RelativeToolTip": "RazorPagesTutorial.Services\\Migrations\\20240330060813_  InitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-30T06:08:13.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20240402041921_spGetEmployeeById.cs",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\Migrations\\20240402041921_spGetEmployeeById.cs",
+              "RelativeDocumentMoniker": "RazorPagesTutorial.Services\\Migrations\\20240402041921_spGetEmployeeById.cs",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\Migrations\\20240402041921_spGetEmployeeById.cs",
+              "RelativeToolTip": "RazorPagesTutorial.Services\\Migrations\\20240402041921_spGetEmployeeById.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-02T04:19:21.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RazorPagesTutorial.Models.csproj",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Models\\RazorPagesTutorial.Models.csproj",
+              "RelativeDocumentMoniker": "RazorPagesTutorial.Models\\RazorPagesTutorial.Models.csproj",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Models\\RazorPagesTutorial.Models.csproj",
+              "RelativeToolTip": "RazorPagesTutorial.Models\\RazorPagesTutorial.Models.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-08-25T10:14:16.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RazorPagesTutorial.Services.csproj",
+              "DocumentMoniker": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj",
+              "RelativeDocumentMoniker": "RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj",
+              "ToolTip": "F:\\A_CODE\\RazorPagesTutorial\\RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj",
+              "RelativeToolTip": "RazorPagesTutorial.Services\\RazorPagesTutorial.Services.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-03-29T11:39:04.615Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
